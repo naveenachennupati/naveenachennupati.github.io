@@ -69,7 +69,7 @@ The 3D interaction is progressive enhancement, with no additional dependencies o
 
 ## Role-title and claims review
 
-- UnitedHealth Group: `Cyber Security Analyst` (as supplied).
+- HCA Healthcare: `Cyber Security Analyst` (as supplied).
 - SSPart Enterprise: `Security Engineer` (as supplied).
 - No seniority was added to official job titles.
 - The standalone explanatory box about project results was removed from the homepage. Specific project study limitations remain alongside the related results, and full methodology remains in the case studies and repositories.

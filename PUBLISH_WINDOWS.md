@@ -63,7 +63,7 @@ The LF/CRLF warnings about Windows line endings are harmless.
 ## 5. Check every section and link
 
 - Home: name, value statement, four career metrics
-- About, expertise, experience (UnitedHealth Group / SSPart Enterprise)
+- About, expertise, experience (HCA Healthcare / SSPart Enterprise)
 - Projects: all three cards, project details, source links, evidence reports
 - Research: all nine IEEE links
 - Education: PhD, Master's, Bachelor's
